@@ -17,22 +17,39 @@ FIRS consists the following fields:
 The report consists 404293 records. I observed there are 3 columns (BIRTH_PLACE, HOME_CITY and HOME_PATROL_ZONE) with huge amount of missing data. I choose to exclude these 3 columns from my analysis.
 
 RangeIndex: 404293 entries, 0 to 404292
+
 Data columns (total 15 columns):
+
 CONTACTID              	404293 non-null int64
+
 TPS_PATROL_ZONE        	404293 non-null int64
+
 NATURE_OF_CONTACT     	 404293 non-null object
+
 CONTACT_DATE           	404293 non-null object
+
 CONTACT_TIME           	404293 non-null object
+
 CONTACT_YEAR           	404293 non-null int64
+
 AGE                    	404293 non-null int64
+
 SEX                    	96760 non-null object
+
 BIRTH_PLACE            	100780 non-null object
+
 SKIN_COLOUR            	361341 non-null object
+
 YEAR_MONTH_OF_BIRTH    	397525 non-null object
+
 UNIQUE_PERSON_ID      	403098 non-null float64
+
 HOME_CITY              	284066 non-null object
+
 HOME_PATROL_ZONE    	205676 non-null float64
+
 FID                    	404293 non-null int64
+
 
 dtypes: float64(2), int64(5), object(8)
 
