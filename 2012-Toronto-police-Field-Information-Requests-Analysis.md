@@ -1,5 +1,5 @@
 # 1 Introduction
-Police will sometimes randomly stop a person for questioning. This is called carding. Although police define this as “_A simple ‘meet-and-greet’ communication between a police office and a community member, wherein a limited exchange of information may occur._ ”  Opponents say it unfairly targets racial minorities, which amounts to racial profiling. The data is from Field Information Reports (FIRS) reported in the year of 2012 ([http://data.torontopolice.on.ca/pages/firs](http://data.torontopolice.on.ca/pages/firs)). I want check whether the racial profiling exist. 
+Police will sometimes randomly stop a person for questioning. Although police define this as “_A simple ‘meet-and-greet’ communication between a police office and a community member, wherein a limited exchange of information may occur._ ”  Opponents say it unfairly targets racial minorities, which amounts to racial profiling. The data is from Field Information Reports (FIRS) reported in the year of 2012 ([http://data.torontopolice.on.ca/pages/firs](http://data.torontopolice.on.ca/pages/firs)). I want check whether the racial profiling exist. 
 
 # 2 Objective
 My approach to this project is to explore the FIRS, then try answer the following questions:
